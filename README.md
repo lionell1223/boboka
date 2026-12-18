@@ -1,15 +1,19 @@
-<h2>🔻LanzXCode🔻 </h2>
+# boboka
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=FF2C10&background=31FF9400&width=435&lines=Welcome+To+My+Repositori+Enjoy🥶)](https://git.io/typing-svg)
+Public release host for Eclipse loader library payloads.
 
+## How to upload / replace the libs zip
 
+1. Open **[Releases](../../releases)**.
+2. Either edit the release `titenidosanlake`, or click **Draft a new release**.
+3. Set/keep the tag `titenidosanlake`, then attach your password-protected zip as a release asset.
+4. Click **Publish release** (or **Update release** when editing).
+5. Put the asset URL in your loader server JSON `DOWNLOAD` field:
 
-HOW TO USE ON TERMUX OR LINUX
-1.npm install
-2.npm start
-3.COPY TELEGRAM TOKEN BOT AND PASTE IN index.js IN LINE 5
+   `https://github.com/lionell1223/boboka/releases/download/titenidosanlake/<ASSET_FILENAME>`
 
-<p align="center"> 
- 𝚅𝙸𝚂𝙸𝚃𝙾𝚁𝚂 𝙲𝙾𝚄𝙽𝚃
- <img src="https://profile-counter.glitch.me/Langzyy999/count.svg" alt="Visitors">
-</p>
+## Notes
+
+- The repo must stay **public** so the loader can download the asset without GitHub login.
+- The zip must be encrypted with the loader's current zip password; the loader saves it as `payload.bin` and extracts it.
+- To replace the libs zip: upload the new asset to a new release/tag, then update `DOWNLOAD` in your server JSON to the new asset URL.
